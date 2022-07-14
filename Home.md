@@ -21,7 +21,7 @@ bar = ['lars', 'paul', 'barret']
 biz = ['kirk', 'george', 'waters']
 ```
 
-This can be mutated with standard python array functions, I also created a series of helper functions which can be found in this Wiki. 
+This can be mutated with standard python array functions, I also created a series of helper functions which can be found in this Wiki. Through this wiki I do reference the file `testData.csv`, this file can be found in the `tests` folder [here](https://github.com/TheArctesian/coalas/blob/main/tests/testData.csv)
 
 ## Install
 
